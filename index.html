@@ -339,6 +339,24 @@ footer a{color:var(--cream)}
 .cv-dl{margin-top:20px;font-size:.9rem}.cv-dl a{color:var(--accent);font-weight:600}
 @media (max-width:760px){.cv-grid{grid-template-columns:1fr}}@media (max-width:420px){.tl li{grid-template-columns:1fr;gap:2px}.cv-head{align-items:flex-start}}
 .search-btn{background:none;border:1px solid rgba(242,235,219,.35);color:var(--cream);border-radius:10px;width:40px;height:38px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex:none}
+/* Entre Nosotros */
+.en-nav{display:inline-flex;flex:none;width:40px;height:38px;align-items:center;justify-content:center;border-radius:10px;border:1px solid rgba(242,235,219,.35)}
+.en-nav img{width:28px;height:28px;border-radius:7px;display:block}
+.en-nav:hover{border-color:var(--cream)}
+@media (max-width:1100px){.en-nav{width:44px;height:44px}}
+@media (max-width:520px){.en-nav{display:none}}
+.en-chip{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:5px 14px 5px 5px;border-radius:999px;border:1px solid var(--line);background:var(--surface,#fff);color:inherit;text-decoration:none;font-size:.92rem;transition:transform .2s}
+.en-chip:hover{transform:translateY(-2px)}
+.en-chip img{width:30px;height:30px;border-radius:8px;flex:none}
+.en-chip b{color:var(--accent)}
+.en-chip.dark{background:rgba(255,255,255,.08);border-color:rgba(242,235,219,.3);color:var(--cream)}
+.en-chip.dark b{color:var(--terra)}
+/* secciones plegables */
+.fold-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border-radius:999px;border:1.5px solid var(--accent);background:none;color:var(--accent);font:inherit;font-weight:600;cursor:pointer;margin-top:18px}
+.fold-btn i{font-style:normal;transition:transform .2s}
+.fold-btn[aria-expanded=true] i{transform:rotate(180deg)}
+.fold-btn:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.fold-body{margin-top:8px}
 .search-btn svg{width:19px;height:19px}.search-btn:hover{border-color:var(--cream)}
 @media (max-width:1100px){.nav .nav-quiet{margin-left:auto}.search-btn{width:44px;height:44px}}
 .hero-music{margin-top:22px;background:rgba(242,235,219,.08);border-color:rgba(242,235,219,.2);color:var(--cream);max-width:520px}
@@ -532,6 +550,7 @@ footer a{color:var(--cream)}
       <li><a href="#preguntas">Preguntas</a></li>
     </ul>
     <a class="nav-quiet" href="#conversar">Conversar</a>
+    <a class="en-nav" href="https://entre-nosotros-web.vercel.app/" target="_blank" rel="noopener" aria-label="Ir a Entre Nosotros" title="Entre Nosotros"><img src="espacios/en.svg" alt="" width="30" height="30"></a>
     <button class="search-btn" id="search-btn" type="button" aria-label="Buscar en el sitio" aria-haspopup="dialog">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
@@ -589,6 +608,7 @@ footer a{color:var(--cream)}
         <a class="btn btn-ghost" href="#recursos">Ver los recursos</a>
       </div>
       <p class="meta">Totalmente gratuito y de libre uso. No hace falta registrarse ni estar en terapia para aprovecharlo.</p>
+      <a class="en-chip dark" href="https://entre-nosotros-web.vercel.app/" target="_blank" rel="noopener"><img src="espacios/en.svg" alt="" width="30" height="30"><span>Un espacio hermano de <b>Entre Nosotros</b></span></a>
       <div class="invite-music hero-music">
         <div class="mus-head"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6" cy="18" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><p>Para leer con calma, si quieres, con <b>piano instrumental</b> de música católica.</p></div>
         <iframe title="Piano instrumental de música católica en Spotify" src="https://open.spotify.com/embed/playlist/2DCDNodbIIleM7S3QmohAy?utm_source=generator&amp;theme=0" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
@@ -1071,6 +1091,7 @@ footer a{color:var(--cream)}
         <div class="tc"><img src="recursos/tarjetas/estoy-a-salvo.jpg" width="1080" height="1920" loading="lazy" alt="Tarjeta de calma: Respiro despacio. Apoyo los pies en el piso. Lo que siento en el cuerpo es ansiedad. Es incómodo, pero no es peligroso. Puedo tragar. Puedo respirar. Esta sensación sube, llega a un pico y después baja. Puedo parar. Puedo descansar. Puedo decir que no. Mi valor no depende de cuánto hago, ni de cómo me siento hoy. Estoy acá. Estoy a salvo."><div><h4>Estoy acá. Estoy a salvo.</h4><p>Para cuando la ansiedad se siente en el cuerpo: es incómoda, pero no es peligrosa, y pasa.</p><div class="tc-btns"><a class="btn btn-terra" href="recursos/tarjetas/estoy-a-salvo.jpg" download>Fondo de pantalla</a><a class="btn tc-alt" href="recursos/tarjetas/estoy-a-salvo.pdf" download>PDF para imprimir</a></div></div></div>
       </div>
       <p class="res-note">Algunos de estos recursos son adaptaciones de materiales de <a href="https://entre-nosotros-web.vercel.app/" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600">Entre Nosotros</a>. Son contenido informativo: no reemplazan una consulta profesional ni la dirección espiritual.</p>
+      <a class="en-chip " href="https://entre-nosotros-web.vercel.app/" target="_blank" rel="noopener"><img src="espacios/en.svg" alt="" width="30" height="30"><span>Más recursos en <b>Entre Nosotros</b></span></a>
     </div>
   </section>
 
@@ -1169,6 +1190,7 @@ footer a{color:var(--cream)}
         <p style="margin-top:16px">Quien acompaña a otros también necesita ser acompañado. Detrás de cada vocación hay una persona con su historia, sus afectos, su cansancio y sus preguntas.</p>
         <p>«Sígueme» nace como un aporte para quienes sostienen a tantos: un lugar con recursos para el camino, abierto a quien lo necesite.</p>
         <p class="po-note">Es un espacio hermano de <a href="https://entre-nosotros-web.vercel.app/" target="_blank" rel="noopener">Entre Nosotros</a> y de <a href="https://a-tu-lado-web.vercel.app/" target="_blank" rel="noopener">A tu Lado</a>.</p>
+        <a class="en-chip " href="https://entre-nosotros-web.vercel.app/" target="_blank" rel="noopener"><img src="espacios/en.svg" alt="" width="30" height="30"><span>Ir a <b>Entre Nosotros</b></span></a>
       </div>
     </div>
     <div class="wrap">
@@ -1386,12 +1408,35 @@ function run(){if(!idx)build();const v=q.value.trim();res.innerHTML="";if(v.leng
  out.sort((a,b)=>b.score-a.score);hint.hidden=out.length>0;if(!out.length){hint.textContent="No encontré resultados para «"+v+"». Prueba con otra palabra.";return}
  out.slice(0,30).forEach(({it})=>{const li=document.createElement("li");const b=document.createElement("button");b.type="button";
   b.innerHTML='<span class="sec">'+esc((it.sec||"").trim())+'</span><span class="t">'+esc(it.t)+'</span><span class="sn">'+snip(it.body,terms[0])+'</span>';
-  b.addEventListener("click",()=>{d.close();it.el.scrollIntoView({behavior:"smooth",block:"center"});it.el.classList.remove("hl-flash");void it.el.offsetWidth;it.el.classList.add("hl-flash");if(it.act)setTimeout(it.act,450)});li.appendChild(b);res.appendChild(li)})}
+  b.addEventListener("click",()=>{d.close();{const fb=it.el.closest&&it.el.closest(".fold-body");if(fb&&fb.hidden){const bt=fb.previousElementSibling;if(bt&&bt.classList.contains("fold-btn"))bt.click()}}it.el.scrollIntoView({behavior:"smooth",block:"center"});it.el.classList.remove("hl-flash");void it.el.offsetWidth;it.el.classList.add("hl-flash");if(it.act)setTimeout(it.act,450)});li.appendChild(b);res.appendChild(li)})}
 document.getElementById("search-btn").addEventListener("click",()=>{d.showModal();q.focus();q.select()});
 document.getElementById("sb-x").addEventListener("click",()=>d.close());
 d.addEventListener("click",e=>{if(e.target===d)d.close()});
 q.addEventListener("input",run);
 document.addEventListener("keydown",e=>{if((e.key==="/"&&!/input|textarea/i.test(document.activeElement.tagName))||((e.ctrlKey||e.metaKey)&&e.key==="k")){e.preventDefault();d.showModal();q.focus()}});
+})();
+</script>
+<script>
+/* Secciones plegables: se ve el encabezado y se despliega el resto con un botón */
+(function(){
+  var FOLD=["emaus","pozo","maria","camino","cuerpo","familia","apego","vida-consagrada","poder","perdon","valoracion","recursos","lecturas"];
+  function unfold(sec){var b=sec&&sec.querySelector(".fold-btn");if(b&&b.getAttribute("aria-expanded")==="false")b.click();}
+  FOLD.forEach(function(id){
+    var sec=document.getElementById(id);if(!sec)return;var h=sec.querySelector("h2");if(!h)return;
+    var head=h.closest(".libre-head, .scene, .wrap > *");if(!head||!head.nextElementSibling)return;
+    var body=document.createElement("div");body.className="fold-body";body.id="fb-"+id;body.hidden=true;
+    var n=head.nextSibling;while(n){var nx=n.nextSibling;body.appendChild(n);n=nx;}
+    var btn=document.createElement("button");btn.type="button";btn.className="fold-btn";btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-controls",body.id);
+    btn.innerHTML='<span>Desplegar</span><i aria-hidden="true">▾</i>';
+    btn.addEventListener("click",function(){var open=btn.getAttribute("aria-expanded")==="true";btn.setAttribute("aria-expanded",String(!open));body.hidden=open;btn.querySelector("span").textContent=open?"Desplegar":"Plegar";if(open)sec.scrollIntoView({block:"start"});else window.dispatchEvent(new Event("resize"));});
+    head.parentNode.insertBefore(btn,head.nextSibling);btn.parentNode.insertBefore(body,btn.nextSibling);
+  });
+  function openFor(hash){if(!hash||hash.length<2)return;var t=document.getElementById(decodeURIComponent(hash.slice(1)));if(!t)return;
+    var fb=t.closest(".fold-body");if(fb&&fb.hidden)unfold(fb.closest("section"));else if(FOLD.indexOf(t.id)>-1)unfold(t);}
+  document.addEventListener("click",function(e){var a=e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute("href"));},true);
+  window.addEventListener("hashchange",function(){openFor(location.hash);});
+  if(location.hash){openFor(location.hash);var t=document.getElementById(location.hash.slice(1));if(t)setTimeout(function(){t.scrollIntoView();},50);}
+  window.__unfoldFor=openFor;
 })();
 </script>
 </body>
