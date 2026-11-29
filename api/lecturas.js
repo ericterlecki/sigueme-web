@@ -29,7 +29,9 @@ module.exports = async (req, res) => {
     const lista = x.saints || x.saint || x.santos || [];
     const santos = (Array.isArray(lista) ? lista : [lista]).map(t => ({
       nombre: (t && (t.name || t.title || t.nombre)) || "",
-      texto: (t && (t.description || t.biography || t.summary || t.text)) || ""
+      rol: (t && (t.short_description || "")) || "",
+      lugar: (t && (t.location || "")) || "",
+      texto: (t && (t.bio || t.short_description || t.description || t.biography || t.summary || t.text)) || ""
     })).filter(t => t.nombre);
     res.setHeader("Cache-Control", "s-maxage=21600, stale-while-revalidate=86400");
     res.status(200).json({

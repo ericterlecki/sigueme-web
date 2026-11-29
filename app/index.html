@@ -1171,7 +1171,7 @@ function santoralRender(d){const k=iso(lDate).slice(5);const own=SANTORAL[k];let
   else{const t=((d&&d.santos)||[])[0];
     if(t){const ta=document.createElement("textarea");ta.innerHTML=String(t.texto||"").replace(/<[^>]+>/g," ");let x=ta.value.replace(/\s+/g," ").trim();
       if(x.length>240){const cut=x.slice(0,240);const dot=cut.lastIndexOf(". ");x=(dot>80?cut.slice(0,dot+1):cut.replace(/\s+\S*$/,"")+"…")}
-      h=`<div class="saint"><h3>${esc(t.nombre)}</h3>${x?`<p class="refl">${esc(x)}</p>`:""}</div>`}}
+      h=`<div class="saint"><h3>${esc(t.nombre)}</h3>${t.rol&&t.rol!==t.texto?`<span class="role">${esc(t.rol)}</span>`:""}${x?`<p class="refl">${esc(x)}</p>`:""}</div>`}}
   $("#s-body").innerHTML=h;$("#santoral").hidden=!h}
 
 /* ---------- CUADERNO ---------- */
