@@ -209,6 +209,14 @@ footer a{color:var(--cream)}
 .phone .scale span{flex:1;height:8px;border-radius:4px;background:rgba(242,235,219,.2)}
 .phone .scale span.on{background:var(--mustard)}
 @media (max-width:720px){.app-card{grid-template-columns:1fr}}
+.inst{margin-top:18px;color:rgba(242,235,219,.88)}.inst summary{cursor:pointer;font-weight:600;color:var(--terra)}.inst b{color:var(--cream)}
+.inst-g{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:12px}.inst-g ol{margin:6px 0 0;padding-left:1.2em}.inst-g li+li{margin-top:4px}.inst-note{margin-top:10px;font-size:.92em}
+@media (max-width:620px){.inst-g{grid-template-columns:1fr}}
+.hr-card{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;margin-top:20px;background:var(--surface);border-radius:18px;padding:clamp(20px,3.5vw,32px);text-decoration:none;color:inherit;border:1px solid transparent;transition:border-color .2s}
+.hr-card:hover{border-color:var(--terra)}.hr-card h3{margin:6px 0 6px;font-size:1.35rem}.hr-card p{margin:0;color:var(--muted)}.hr-card .eyebrow{color:inherit;opacity:.8}
+.hr-go{font-weight:700;white-space:nowrap;color:var(--terra)}
+@media (max-width:720px){.hr-card{grid-template-columns:auto 1fr}.hr-go{grid-column:1/-1}}
+
 
 /* Lecturas */
 .books{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -643,7 +651,7 @@ footer a{color:var(--cream)}
       <p class="common">Recursos para cuidar la vida interior en la formación, el ministerio y la vida consagrada: una app para el examen del día, la Palabra que consuela, lecturas y algunas claves para el camino.</p>
       <p class="hero-motto">Orientado a favorecer el ser plenamente hombres y mujeres de Dios: <b>totalmente humanos, totalmente de Dios.</b> Un camino hacia una <b>vida en abundancia</b> (Jn 10,10), que abraza la vida «como viene» con <b>mirada de misericordia</b>, haciendo crecer la <b>cultura del encuentro.</b></p>
       <div class="btns">
-        <a class="btn btn-terra" href="app/" target="_blank" rel="noopener">Abrir la app</a>
+        <a class="btn btn-terra" href="#app">Descargar la app</a>
         <a class="btn btn-ghost" href="#recursos">Ver los recursos</a>
       </div>
       <p class="meta">Totalmente gratuito y de libre uso. No hace falta registrarse ni estar en terapia para aprovecharlo.</p>
@@ -1172,8 +1180,17 @@ footer a{color:var(--cream)}
             <li>Estado de ánimo, emociones, consolación y desolación</li>
             <li>La Palabra: frases de la Escritura y de los santos para consolar</li>
             <li>Revisión semanal para compartir con tu acompañante espiritual o tu terapeuta</li>
+            <li><b>Las 40 herramientas para regular las emociones</b>, con un registro para practicarlas</li>
           </ul>
-          <div class="btns"><a class="btn btn-terra" href="app/" target="_blank" rel="noopener">Abrir la app</a></div>
+          <div class="btns"><a class="btn btn-terra" href="app/" target="_blank" rel="noopener">Descargar la app</a></div>
+          <details class="inst">
+            <summary>¿Cómo se instala en el celular?</summary>
+            <div class="inst-g">
+              <div><b>En iPhone (Safari)</b><ol><li>Toca «Descargar la app»; se abre en Safari.</li><li>Toca el botón <b>Compartir</b> (el cuadrado con la flecha hacia arriba).</li><li>Elige <b>«Agregar a inicio»</b> y después <b>«Agregar»</b>.</li></ol></div>
+              <div><b>En Android (Chrome)</b><ol><li>Toca «Descargar la app»; se abre en Chrome.</li><li>Toca <b>«Instalar la app»</b> en el aviso, o el menú <b>⋮</b> arriba a la derecha.</li><li>Elige <b>«Instalar app»</b> o <b>«Agregar a la pantalla principal»</b>.</li></ol></div>
+            </div>
+            <p class="inst-note">Queda con su ícono, como cualquier aplicación. Es gratis y no pide registrarse.</p>
+          </details>
         </div>
         <div class="phone" aria-hidden="true">
           <div class="ph-top"><svg><use href="#simbolo"/></svg>Examen del día</div>
@@ -1182,6 +1199,11 @@ footer a{color:var(--cream)}
           <div class="ph-row"><b>5 · Mañana</b>La gracia que pido: paciencia</div>
         </div>
       </div>
+      <a class="hr-card" href="https://entre-nosotros-web.vercel.app/guia/herramientas-de-regulacion/" target="_blank" rel="noopener">
+        <img src="espacios/herramientas.svg" alt="" width="64" height="64">
+        <div><p class="eyebrow">También para ti</p><h3>Herramientas para regular tus emociones</h3><p>40 recursos sencillos, paso a paso y con ejemplos, para cuando la emoción sube: respirar, frenar, volver al presente, pensar distinto y cuidarte.</p></div>
+        <span class="hr-go">Ver las herramientas ↗</span>
+      </a>
     </div>
   </section>
 
