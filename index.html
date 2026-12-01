@@ -464,7 +464,8 @@ footer a{color:var(--cream)}
 .mobile-menu .mm-sub a{padding-left:14px}
 /* el botón de menú también en pantallas medianas, donde el menú de arriba no entra */
 @media (max-width:1100px){.nav > .wrap > ul{display:none}.menu-btn{display:inline-flex}.nav .nav-quiet{margin-left:auto}}
-@media (min-width:1101px){.mobile-menu{display:none!important}}
+.menu-btn{display:inline-flex!important}
+@media (min-width:1101px){.mobile-menu .wrap ul{columns:3;column-gap:40px;display:block}.mobile-menu li{break-inside:avoid}}
 
 /* Fondos fotográficos (naturaleza) con velo petróleo para que el texto se lea bien */
 .hero,.libre,.capo,.contact{background-color:var(--petrol);background-size:cover;background-repeat:no-repeat}
